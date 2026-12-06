@@ -11,13 +11,13 @@
   },
   "devDependencies": {
     "@eslint/js": "^10.0.1",
-    "eslint": "^10.15.0",
+    "eslint": "^10.16.0",
     "jszip": "^3.10.2"
   },
   "overrides": {
-    "minimatch": "^11.0.4"
+    "minimatch": "^11.0.10"
   },
   "engines": {
-    "node": ">=22"
+    "node": ">=26"
   }
 }

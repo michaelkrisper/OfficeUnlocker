@@ -24,7 +24,7 @@
 
 ## Development
 
-Requirements: Node.js 22 or newer. There is no build step; the files in the
+Requirements: Node.js 26 or newer. There is no build step; the files in the
 repository root are the app.
 
 ```bash

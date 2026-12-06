@@ -19,7 +19,7 @@ encryption.**
 [![CI](https://github.com/michaelkrisper/OfficeUnlocker/actions/workflows/ci.yml/badge.svg)](https://github.com/michaelkrisper/OfficeUnlocker/actions/workflows/ci.yml)
 [![Version](https://img.shields.io/github/v/tag/michaelkrisper/OfficeUnlocker?sort=semver&label=version)](https://github.com/michaelkrisper/OfficeUnlocker/releases)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
-[![Node.js](https://img.shields.io/badge/node-%E2%89%A522-339933)](package.json)
+[![Node.js](https://img.shields.io/badge/node-%E2%89%A526-339933)](package.json)
 
 ## How it works
 
